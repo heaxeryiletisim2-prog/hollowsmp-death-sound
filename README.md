@@ -1,0 +1,2 @@
+# hollowsmp-death-sound
+asd
