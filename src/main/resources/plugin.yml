@@ -1,0 +1,16 @@
+name: HollowDeathSound
+version: ${project.version}
+main: com.hollow.deathsound.HollowDeathSound
+api-version: '1.21'
+author: Hollow
+description: Oyuncu ve botlar olunce Warden olum sesini calar.
+commands:
+  hollowdeathsound:
+    description: HollowDeathSound yonetim komutu
+    usage: /<command> <reload|test>
+    aliases: [hds]
+    permission: hollowdeathsound.admin
+permissions:
+  hollowdeathsound.admin:
+    description: HollowDeathSound komutlarini kullanir
+    default: op

@@ -1,0 +1,22 @@
+# HollowDeathSound ayarlari
+# Olum sesi: Minecraft'taki Warden olum sesi (kaynak paketi gerekmez)
+
+# Ses modu:
+#   GLOBAL  -> sunucudaki herkes, nerede olursa olsun sesi duyar
+#   NEARBY  -> sadece olen kisinin yakinindaki oyuncular duyar
+mode: GLOBAL
+nearby-radius: 48
+
+# Ses seviyesi (1.0 = normal) ve ses tonu
+volume: 1.0
+pitch: 1.0
+
+# Hangi olumlerde calsin? (Carpet/Citizens vb. oyuncu tipli botlar "bot" sayilir)
+play-for-players: true
+play-for-bots: true
+
+messages:
+  reloaded: "&aHollowDeathSound ayarlari yenilendi."
+  test: "&aOlum sesi caliniyor..."
+  no-permission: "&cBu komutu kullanamazsin."
+  usage: "&eKullanim: /hollowdeathsound <reload|test>"
